@@ -105,7 +105,8 @@ All functions are pure, composable, and stateless, making the pipeline easy to t
 | `04_merchant_normalization_analysis.ipynb`       | Canonical merchant design                |
 | `05_merchant_vectorization.ipynb`                | TF-IDF vectorization strategy            |
 | `06_merchant_similarity.ipynb`                   | Similarity behavior and threshold tuning |
-| `07_merchant_normalization_error_analysis.ipynb` | Final ML error analysis                  |
+| `07_merchant_normalization_error_analysis.ipynb` | Merchant normalization error analysis    |
+| `08_final_error_analysis.ipynb`                  | Final ML error analysis                  |
 
 
 ## Merchant Normalization
